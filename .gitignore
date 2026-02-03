@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Env
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Excel Data (keep folder structure but ignore large files if strictly needed, but manual says ignore)
+data/*.xlsx
+data/*.xls
+!data/sample.xlsx
+# Keep sample if it exists and is small, but if user has real data, better ignore.
+# Assuming user wants to keep the code clean.
+# I will ignore all xlsx. User can force add if needed.
+*.xlsx
+
+# Reports (generated)
+reports/*
+!reports/.gitkeep
+
+# VS Code
+.vscode/
+
+# Streamlit
+.streamlit/secrets.toml
